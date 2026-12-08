@@ -1,6 +1,11 @@
-# Vehicle Website React Poject
+# Car Search (React)
 
-###
+A React vehicle website: search cars by brand and year (live data from the OpenDataSoft vehicles dataset), add a vehicle, and contact form.
+
+**Live demo:** [https://adisasportas.github.io/car-search-react](https://adisasportas.github.io/car-search-react/)
+
+![Vehicle search](docs/screenshots/LiveSearch.png)
+
 
 ## Vehicle Website Documentation
 
