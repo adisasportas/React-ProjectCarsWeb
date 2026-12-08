@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import "../screens-css/ConnectUs.css";
+import '../screens-css/ContactUs.css';
 
-const ConnectUs = () => {
+const ContactUs = () => {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [message, setMessage] = useState('');
@@ -21,10 +21,11 @@ const ConnectUs = () => {
   };
 
   return (
-     
     <div className="connect-us-container">
       <h1>Contact Us</h1>
-      <p>If you have any questions or inquiries, feel free to contact us using the information below:</p>
+      <p>
+        If you have any questions or inquiries, feel free to contact us using the information below:
+      </p>
       <div className="contact-info">
         <div className="contact-item">
           <h2>Address:</h2>
@@ -43,15 +44,32 @@ const ConnectUs = () => {
       <form onSubmit={handleSubmit}>
         <div className="form-group">
           <label htmlFor="name">Name:</label>
-          <input type="text" id="name" value={name} onChange={(e) => setName(e.target.value)} required />
+          <input
+            type="text"
+            id="name"
+            value={name}
+            onChange={(e) => setName(e.target.value)}
+            required
+          />
         </div>
         <div className="form-group">
           <label htmlFor="email">Email:</label>
-          <input type="email" id="email" value={email} onChange={(e) => setEmail(e.target.value)} required />
+          <input
+            type="email"
+            id="email"
+            value={email}
+            onChange={(e) => setEmail(e.target.value)}
+            required
+          />
         </div>
         <div className="form-group">
           <label htmlFor="message">Message:</label>
-          <textarea id="message" value={message} onChange={(e) => setMessage(e.target.value)} required />
+          <textarea
+            id="message"
+            value={message}
+            onChange={(e) => setMessage(e.target.value)}
+            required
+          />
         </div>
         <button type="submit">Send</button>
       </form>
@@ -59,4 +77,4 @@ const ConnectUs = () => {
   );
 };
 
-export default ConnectUs;
+export default ContactUs;

@@ -1,4 +1,4 @@
-.Cars{
+.Cars {
   min-height: calc(100vh - 200px); /* גובה מינימלי של 100vh פחות 200px */
   background-image: url('https://cdn.pixabay.com/photo/2014/10/22/17/22/car-498244_1280.jpg');
   background-size: 100% auto;
@@ -48,7 +48,6 @@
   padding: 10px; /* מרווח פנימי */
   background-color: #e0d6d6c9; /* רקע אפור בהיר */
   border-radius: 15px; /* פינות מעוגלות */
-  
 }
 .containerdivinput {
   display: flex;
@@ -74,11 +73,10 @@
 label {
   color: rgb(245, 239, 239);
   size: 3cm;
-  background-color:#363535;
-  
+  background-color: #363535;
 }
 
-input[type="text"] {
+input[type='text'] {
   background-color: #6b6a6a; /* אפור */
   color: rgb(243, 232, 232);
   padding: 10px; /* הוספת רווח בין התוכן לגבולות */
