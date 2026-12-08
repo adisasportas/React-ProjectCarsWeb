@@ -31,3 +31,9 @@
   height: 24px;
   margin-right: 10px;
 }
+
+.link-container .link {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: none;
+}
