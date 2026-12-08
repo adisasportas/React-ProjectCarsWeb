@@ -31,13 +31,17 @@ const Cars = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
+    if (!make.trim() || !model.trim()) {
+      alert('Please enter at least a brand and a model');
+      return;
+    }
     const newCar = { make, model, year: parseInt(year, 10) || year, vclass };
     setCars(currentCars => [...currentCars, newCar]);
     // Clear the input fields after adding a new car
     setMake('');
     setModel('');
     setYear('');
-    // setCars('');
+    setClass('');
     alert('Car added successfully!');
   };
 

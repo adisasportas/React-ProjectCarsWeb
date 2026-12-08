@@ -1,5 +1,5 @@
 import React from "react";
-import ReactDOM from "react-dom";
+import ReactDOM from "react-dom/client";
 import "./index.css";
 import reportWebVitals from "./reportWebVitals";
 import MyRouter from "./components/navBar/MyRouter";
@@ -10,10 +10,9 @@ import AboutMe from "./components/screens/AboutMe";
 import Cars from "./components/screens/Cars";
 import CarsSearch from "./components/screens/CarSearch";
 import ConnectUs from"./components/screens/ConnectUs";
-ReactDOM.render(
+ReactDOM.createRoot(document.getElementById("root")).render(
   <BrowserRouter>
   <MyRouter />
-  <Footer />
     {/* Add array of routes, each route will tell which component to render
   in a certain path */}
     <Routes>
@@ -27,8 +26,8 @@ ReactDOM.render(
         element={<h3 className="text-center">404 - page not found!</h3>}
         />
     </Routes>
-  </BrowserRouter>,
-  document.getElementById("root")
+    <Footer />
+  </BrowserRouter>
 );
 
 
