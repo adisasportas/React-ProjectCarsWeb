@@ -6,7 +6,6 @@ A React vehicle website: search cars by brand and year (live data from the OpenD
 
 ![Vehicle search](docs/screenshots/LiveSearch.png)
 
-
 ## Vehicle Website Documentation
 
 ### This documentation provides an overview of the features and functionality of the Vehicle Website.
@@ -55,7 +54,7 @@ A React vehicle website: search cars by brand and year (live data from the OpenD
 
 ### In the project directory, you can run:
 
-1. `npm start`
+1. `npm run dev`
 
    After running this command in the terminal, the Bootstrap library will be installed in your project and you can use it on your site.
 
