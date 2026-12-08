@@ -1,5 +1,6 @@
 import { render, screen, fireEvent } from '@testing-library/react';
 import CarSearch, { filterCars } from './components/screens/CarSearch';
+import AddCar from './components/screens/AddCar';
 
 const cars = [
   { make: 'Toyota', model: 'Corolla', year: '2003', vclass: 'Compact' },
@@ -23,7 +24,7 @@ test('does not crash on missing make or numeric year', () => {
 });
 
 test('search page renders fetched cars and opens details', async () => {
-  global.fetch = jest.fn(() =>
+  global.fetch = vi.fn(() =>
     Promise.resolve({ ok: true, json: () => Promise.resolve({ results: cars.slice(0, 3) }) })
   );
   render(<CarSearch />);
@@ -32,11 +33,10 @@ test('search page renders fetched cars and opens details', async () => {
 });
 
 test('add car form adds a car to the list', async () => {
-  global.fetch = jest.fn(() =>
+  global.fetch = vi.fn(() =>
     Promise.resolve({ ok: true, json: () => Promise.resolve({ results: [] }) })
   );
-  window.alert = jest.fn();
-  const AddCar = require('./components/screens/AddCar').default;
+  window.alert = vi.fn();
   render(<AddCar />);
   const inputs = await screen.findAllByRole('textbox');
   fireEvent.change(inputs[0], { target: { name: 'make', value: 'Mazda' } });

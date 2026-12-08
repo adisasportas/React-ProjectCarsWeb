@@ -23,11 +23,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
       - run: npm install --no-audit --no-fund
       - run: npm run build
-        env:
-          REACT_APP_PIXABAY_KEY: ${{ secrets.REACT_APP_PIXABAY_KEY }}
       # Single-page app: serve index.html for deep links like /Cars
       - run: cp build/index.html build/404.html
       - uses: actions/upload-pages-artifact@v3
